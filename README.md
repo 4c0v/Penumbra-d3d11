@@ -52,7 +52,7 @@ Open `Documents\Penumbra Overture\Episode1\hpl.log`
 ## Frontier
 
 - **Audio:** OpenAL output cuts out constantly
-- **Physics:** behaves a bit off compared to the original
+- **Physics:** Mear-original physics, still needs tuning
 - **Shaders:** tuning the HLSL output
 
 ## Backend
