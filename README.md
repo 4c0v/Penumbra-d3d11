@@ -1,19 +1,20 @@
 # Penumbra-d3d11
 My little port from OpenGL to DirectX11
 
-![Progress](https://img.shields.io/badge/progress-87--93%25_(approx)-809099?style=for-the-badge&labelColor=131313)
+![Progress](https://img.shields.io/badge/progress-97%25_(approx)-809099?style=for-the-badge&labelColor=131313)
 ![full game build](https://img.shields.io/badge/full_game_build-done-809099?style=flat-square&labelColor=131313)
 ![playable](https://img.shields.io/badge/playable-yes-809099?style=flat-square&labelColor=131313)
 
 ![backend](https://img.shields.io/badge/backend-done-809099?style=flat-square&labelColor=131313)
-![HLSL shaders](https://img.shields.io/badge/HLSL_shaders-51_ported-809099?style=flat-square&labelColor=131313)
+![HLSL shaders](https://img.shields.io/badge/HLSL_shaders-59_ported-809099?style=flat-square&labelColor=131313)
 ![checks](https://img.shields.io/badge/checks-84%2F84_passing-809099?style=flat-square&labelColor=131313)
 ![GPU](https://img.shields.io/badge/verified_on-real_GPU_FL_11.0-809099?style=flat-square&labelColor=131313)
-![first run](https://img.shields.io/badge/first_run-done-809099?style=flat-square&labelColor=131313)
-![physics](https://img.shields.io/badge/physics-needs_tuning-131313?style=flat-square&labelColor=131313)
-![shader tuning](https://img.shields.io/badge/shader_tuning-in_progress-131313?style=flat-square&labelColor=131313)
 
 ## How it's going
+
+  ![SSR/Final](screenshots/SSR.png)
+
+  `Soft shadows, 4x MSAA, anisotropic filtering, FXAA, TAA, sharpening, HDR, auto exposure, GGX specular, SSAO, SSR and volumetric lighting on D3D11`
 
 Added TAA and fixed the issue where the notebook phases through the map and thus you can't progress, fixed multiple stability issues like map loading.
 
@@ -51,9 +52,9 @@ Open `Documents\Penumbra Overture\Episode1\hpl.log`
   
 ## Frontier
 
-- **Audio:** OpenAL output cuts out constantly
-- **Physics:** Near-original physics, still needs tuning
-- **Shaders:** tuning the HLSL output
+- **Audio:** OpenAL outputs correctly.
+- **Physics:** Near-original physics.
+- **Shaders:** tuning the HLSL output.
 
 ## Backend
 
@@ -61,7 +62,7 @@ Open `Documents\Penumbra Overture\Episode1\hpl.log`
 
 ## Shaders
 
-- 51 HLSL files from 64 Cg originals the rest are old-GPU fallbacks and two-pass spot lights skipped.
+- 59 HLSL files from 64 Cg originals the rest are old-GPU fallbacks and two-pass spot lights skipped.
 
 - Compiled at runtime with `D3DCompile`; the engine still asks for `X.cg` and gets `X.hlsl`.
 
