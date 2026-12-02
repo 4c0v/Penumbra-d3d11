@@ -12,6 +12,7 @@ My little port from OpenGL to DirectX11
 ## How it's going
 
   `Soft shadows, 4x MSAA, anisotropic filtering, FXAA, TAA, sharpening, HDR, auto exposure, GGX specular, SSAO, SSR and volumetric lighting on D3D11`
+  
   ![SSR/Final](screenshots/SSR.png)
 
 Added TAA and fixed the issue where the notebook phases through the map and thus you can't progress, fixed multiple stability issues like map loading.
